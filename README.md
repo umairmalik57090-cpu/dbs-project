@@ -26,4 +26,4 @@ This is a Database System Theory project containing SQL scripts for a student ho
 3. Execute the SQL script to create the database and tables
 
 ## Author
-4th Semester - Data Base System Theory Project
+Muhammad Umair
